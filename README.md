@@ -2,9 +2,9 @@
 
 Custom flight controller for research drones, designed in Altium Designer.
 
-<p align="center">
-  <img src="images/pcb-layout.png" alt="UAV-FC PCB layout in Altium Designer" width="500">
-</p>
+| 3D view | PCB layout |
+|:---:|:---:|
+| <img src="images/xfly-pro.png" alt="XFly Pro flight controller, 3D view" width="380"> | <img src="images/pcb-layout.png" alt="PCB layout in Altium Designer" width="380"> |
 
 ## Hardware
 
