@@ -1,0 +1,27 @@
+# UAV-FC
+
+Custom flight controller for research drones, designed in Altium Designer.
+
+<p align="center">
+  <img src="images/pcb-layout.png" alt="UAV-FC PCB layout in Altium Designer" width="500">
+</p>
+
+## Hardware
+
+| Part | Component |
+|---|---|
+| MCU | STM32F745VIT6 |
+| IMU | ICM-42688-P and ICM-45686 |
+| Barometer | DPS310 and BMP388 |
+| Flash | W25Q128 (16 MB) |
+| Power | AP63205 5 V buck, two 3.3 V LDOs |
+| Connections | 6 motor outputs, GPS, receiver, UART, I2C, SPI, USB, SWD, LED strip, buzzer |
+
+## Files
+
+- [`Drone_project.pdf`](Drone_project.pdf): full schematics and PCB layout (V2.0)
+- `drone_mcu.SchDoc`, `drone_connectors.SchDoc`: Altium schematic sheets
+
+## Authors
+
+Mugesram K. and Kopithan M.
